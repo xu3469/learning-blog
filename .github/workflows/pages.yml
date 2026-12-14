@@ -1,0 +1,66 @@
+name: Build and deploy Quartz
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quartz-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Resolve the GitHub Pages address
+        id: address
+        shell: bash
+        run: |
+          repository="${GITHUB_REPOSITORY,,}"
+          host="${repository%/*}.github.io"
+          name="${repository#*/}"
+          if [[ "$name" == "$host" ]]; then
+            echo "base=$host" >> "$GITHUB_OUTPUT"
+          else
+            echo "base=$host/$name" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: quartz-community/action@v1
+        id: quartz
+        with:
+          quartz-version: '5.5.0'
+          directory: vault/site
+          base-url: ${{ steps.address.outputs.base }}
+          upload-pages-artifact: 'false'
+      - name: Verify the homepage
+        shell: bash
+        env:
+          SITE_OUTPUT: ${{ steps.quartz.outputs.output }}
+        run: test -s "$SITE_OUTPUT/index.html"
+      - uses: actions/upload-pages-artifact@v5
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: ${{ steps.quartz.outputs.output }}
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: deployment

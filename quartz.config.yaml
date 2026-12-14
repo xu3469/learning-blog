@@ -1,0 +1,38 @@
+extends: default
+configuration:
+  pageTitle: 知識筆記
+  pageTitleSuffix: '｜知識筆記'
+  locale: zh-TW
+  analytics: null
+  baseUrl: null
+  publishAssets: referenced
+  theme:
+    fontOrigin: local
+    colors:
+      lightMode:
+        light: '#faf8f2'
+        lightgray: '#e8e1d5'
+        gray: '#736d63'
+        darkgray: '#4a453d'
+        dark: '#25241f'
+        secondary: '#315e4c'
+        tertiary: '#7a4a27'
+        highlight: 'rgba(49, 94, 76, 0.10)'
+        textHighlight: '#f2df9d'
+      darkMode:
+        light: '#1c211e'
+        lightgray: '#343d36'
+        gray: '#a5ada2'
+        darkgray: '#d0d4cb'
+        dark: '#f5f2e9'
+        secondary: '#aad1b7'
+        tertiary: '#e4b88f'
+        highlight: 'rgba(170, 209, 183, 0.15)'
+        textHighlight: '#655638'
+plugins:
+  - source: '@quartz-community/explicit-publish'
+    enabled: true
+  - source: '@quartz-community/og-image'
+    enabled: false
+  - source: '@quartz-community/cname'
+    enabled: false
