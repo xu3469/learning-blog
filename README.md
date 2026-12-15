@@ -1,4 +1,8 @@
-# 知識筆記
+# 我的 DevOps 學習筆記
+
+**[📚 進入學習部落格 →](https://xu3469.github.io/learning-blog/)**　查找每日課程筆記、技術主題與實作紀錄。
+
+## 編寫環境
 
 在 Windows 上用 Obsidian 寫作，讓 Codex 依 LLM Wiki 規則整理來源、標籤和交叉引用，再由 Quartz 5 產出 HTML。GitHub Actions 會在 `main` 更新時建置及發布網站，對 `main` 的 Pull Request 則會先驗證建置。
 

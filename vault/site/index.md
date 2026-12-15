@@ -1,15 +1,28 @@
 ---
-title: 知識筆記
-description: 文章、主題索引與彼此相連的筆記。
+title: 我的 DevOps 學習筆記
 publish: true
 ---
 
-這裡收錄寫完後還會回頭修訂的文章。每篇文章可以從標籤找到同主題的筆記，也可以沿著內文連結看相關文章。
+[[#📚 每日課程筆記|按日期找課程]]　·　[[#📖 技術主題分類|按主題複習]]　·　[[#📝 實作紀錄|看實作步驟]]
 
-## 文章
+<!-- public-catalog:start -->
 
-- [[writing-workflow|從草稿到發布]]
+## 📚 每日課程筆記
 
-## 主題
+目前尚無公開課程筆記。可以先從下方的實作紀錄開始。
 
-- [[knowledge-management|知識管理]]
+## 📖 技術主題分類
+
+- **知識管理**　[[knowledge-management|如何整理文章與引用來源]]
+- **網頁與網址**　[[reading-a-url|看懂 HTTPS、路徑與查詢參數]]
+- **寫作與發布**　[[writing-workflow|用 Obsidian 整理草稿與標籤]]
+
+## 📝 實作紀錄
+
+**[[reading-a-url|如何讀懂網址？從部落格連結看懂 URL]]**　2026/12/14\
+用一個部落格網址，分辨 HTTPS、網域、路徑、查詢參數與片段。
+
+**[[writing-workflow|從草稿到發布]]**　2026/12/14\
+從 Obsidian 寫作、整理參考資料，到審閱並發布文章。
+
+<!-- public-catalog:end -->
