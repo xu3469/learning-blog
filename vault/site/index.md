@@ -9,13 +9,17 @@ publish: true
 
 ## 📚 每日課程筆記
 
-目前尚無公開課程筆記。可以先從下方的實作紀錄開始。
+**[[learning-2026-12-14|GitHub 已收到文章，為什麼網站還看不到？]]**　2026/12/14\
+從一次部署失敗學會檢查 Git 暫存區、比對提交編號，再到 GitHub Pages 驗收文章。
 
 ## 📖 技術主題分類
 
 - **知識管理**　[[knowledge-management|如何整理文章與引用來源]]
 - **網頁與網址**　[[reading-a-url|看懂 HTTPS、路徑與查詢參數]]
 - **寫作與發布**　[[writing-workflow|用 Obsidian 整理草稿與標籤]]
+- **Git**　[[learning-2026-12-14|GitHub 已收到文章，為什麼網站還看不到？]]
+- **GitHub Actions**　[[learning-2026-12-14|GitHub 已收到文章，為什麼網站還看不到？]]
+- **GitHub Pages**　[[learning-2026-12-14|GitHub 已收到文章，為什麼網站還看不到？]]
 
 ## 📝 實作紀錄
 

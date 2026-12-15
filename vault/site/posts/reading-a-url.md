@@ -30,3 +30,4 @@ publish: true
 ## 延伸閱讀
 
 - [[writing-workflow|從草稿到發布]] 說明這個部落格的文章如何從 Obsidian 草稿變成網頁。
+- [[learning-2026-12-14|GitHub 已收到文章，為什麼網站還看不到？]] 從 Git 暫存區一路查到正式網址，確認讀者看到的是哪一版。
