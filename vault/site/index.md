@@ -9,7 +9,7 @@ publish: true
 
 ## 📚 每日課程筆記
 
-**[[course-2026-12-19|2026-12-19 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]**　2026/12/19\
+**[[course-2026-12-18|2026-12-18 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]**　2026/12/18\
 從 Nginx 狀態頁追到 Prometheus 查詢，讀懂每秒 0.2 次請求的來源，再用停站與流量暴增兩個情境練習判讀告警。
 
 **[[course-2026-12-17|2026-12-17 DevOps 課程筆記｜Docker 基礎與實戰個人學習筆記]]**　2026/12/17\
@@ -27,13 +27,13 @@ publish: true
 - **網頁與網址**　[[reading-a-url|看懂 HTTPS、路徑與查詢參數]]
 - **寫作與發布**　[[writing-workflow|用 Obsidian 整理草稿與標籤]]
 - **CI/CD**　[[course-2026-12-16|2026-12-16 DevOps 課程筆記｜學習部落格核心觀念與完整流程]]
-- **DevOps**　[[course-2026-12-19|2026-12-19 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]、[[course-2026-12-17|2026-12-17 DevOps 課程筆記｜Docker 基礎與實戰個人學習筆記]]、[[course-2026-12-16|2026-12-16 DevOps 課程筆記｜學習部落格核心觀念與完整流程]]、[[course-2026-12-14|2026-12-14 DevOps 課程筆記｜從一篇筆記到一個看得到的網站]]
-- **Docker**　[[course-2026-12-19|2026-12-19 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]、[[course-2026-12-17|2026-12-17 DevOps 課程筆記｜Docker 基礎與實戰個人學習筆記]]
+- **DevOps**　[[course-2026-12-18|2026-12-18 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]、[[course-2026-12-17|2026-12-17 DevOps 課程筆記｜Docker 基礎與實戰個人學習筆記]]、[[course-2026-12-16|2026-12-16 DevOps 課程筆記｜學習部落格核心觀念與完整流程]]、[[course-2026-12-14|2026-12-14 DevOps 課程筆記｜從一篇筆記到一個看得到的網站]]
+- **Docker**　[[course-2026-12-18|2026-12-18 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]、[[course-2026-12-17|2026-12-17 DevOps 課程筆記｜Docker 基礎與實戰個人學習筆記]]
 - **Git**　[[course-2026-12-16|2026-12-16 DevOps 課程筆記｜學習部落格核心觀念與完整流程]]、[[course-2026-12-14|2026-12-14 DevOps 課程筆記｜從一篇筆記到一個看得到的網站]]、[[learning-2026-12-14|GitHub 已收到文章，為什麼網站還看不到？]]
 - **GitHub Actions**　[[learning-2026-12-14|GitHub 已收到文章，為什麼網站還看不到？]]
 - **GitHub Pages**　[[learning-2026-12-14|GitHub 已收到文章，為什麼網站還看不到？]]
 - **Linux**　[[course-2026-12-17|2026-12-17 DevOps 課程筆記｜Docker 基礎與實戰個人學習筆記]]
-- **prometheus**　[[course-2026-12-19|2026-12-19 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]
+- **prometheus**　[[course-2026-12-18|2026-12-18 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]
 
 ## 📝 實作紀錄
 
