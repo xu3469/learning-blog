@@ -9,6 +9,9 @@ publish: true
 
 ## 📚 每日課程筆記
 
+**[[course-2026-12-24|2026-12-24 AWS 課程筆記｜課程回顧與 CloudFormation 實戰架構]]**　2026/12/24\
+整合 AWS 基礎架構與監控、DevSecOps 靜態掃描流程、CloudFormation 與 IaC 變更路徑，並整理 39 個核心專有名詞對照。
+
 **[[course-2026-12-21|2026-12-21 AWS 課程筆記｜黑板架構與運作流程]]**　2026/12/21\
 從私有 EC2 如何連上網際網路，讀懂 IAM、VPC 與儲存服務的分工，再用網站斷線的例子區分監控、稽核與災難復原。
 
@@ -29,8 +32,9 @@ publish: true
 - **知識管理**　[[course-2026-12-14|2026-12-14 DevOps 課程筆記｜從一篇筆記到一個看得到的網站]]、[[knowledge-management|如何整理文章與引用來源]]
 - **網頁與網址**　[[reading-a-url|看懂 HTTPS、路徑與查詢參數]]
 - **寫作與發布**　[[writing-workflow|用 Obsidian 整理草稿與標籤]]
-- **AWS**　[[course-2026-12-21|2026-12-21 AWS 課程筆記｜黑板架構與運作流程]]
-- **CI/CD**　[[course-2026-12-16|2026-12-16 DevOps 課程筆記｜學習部落格核心觀念與完整流程]]
+- **AWS**　[[course-2026-12-24|2026-12-24 AWS 課程筆記｜課程回顧與 CloudFormation 實戰架構]]、[[course-2026-12-21|2026-12-21 AWS 課程筆記｜黑板架構與運作流程]]
+- **CI/CD**　[[course-2026-12-24|2026-12-24 AWS 課程筆記｜課程回顧與 CloudFormation 實戰架構]]、[[course-2026-12-16|2026-12-16 DevOps 課程筆記｜學習部落格核心觀念與完整流程]]
+- **cloudformation**　[[course-2026-12-24|2026-12-24 AWS 課程筆記｜課程回顧與 CloudFormation 實戰架構]]
 - **DevOps**　[[course-2026-12-18|2026-12-18 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]、[[course-2026-12-17|2026-12-17 DevOps 課程筆記｜Docker 基礎與實戰個人學習筆記]]、[[course-2026-12-16|2026-12-16 DevOps 課程筆記｜學習部落格核心觀念與完整流程]]、[[course-2026-12-14|2026-12-14 DevOps 課程筆記｜從一篇筆記到一個看得到的網站]]
 - **Docker**　[[course-2026-12-18|2026-12-18 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]、[[course-2026-12-17|2026-12-17 DevOps 課程筆記｜Docker 基礎與實戰個人學習筆記]]
 - **Git**　[[course-2026-12-16|2026-12-16 DevOps 課程筆記｜學習部落格核心觀念與完整流程]]、[[course-2026-12-14|2026-12-14 DevOps 課程筆記｜從一篇筆記到一個看得到的網站]]、[[learning-2026-12-14|GitHub 已收到文章，為什麼網站還看不到？]]
