@@ -9,6 +9,9 @@ publish: true
 
 ## 📚 每日課程筆記
 
+**[[course-2026-12-30|2026-12-30 AWS 課程筆記｜Amazon RDS 完整生命週期與維運實戰]]**　2026/12/30\
+以 100 萬筆課程評論網站為情境，從 VPC 隔離、搬遷、最小權限與索引調校，走到 PITR 救援、監控、唯讀複本與安全清理。
+
 **[[course-2026-12-28|2026-12-28 AWS 課程筆記｜資料庫、容器部署與雲端維運]]**　2026/12/28\
 從資料庫連線、索引與備份，走到容器部署，再用玩家連不上遊戲的案例練習查證。
 
@@ -35,10 +38,10 @@ publish: true
 - **知識管理**　[[course-2026-12-14|2026-12-14 DevOps 課程筆記｜從一篇筆記到一個看得到的網站]]、[[knowledge-management|如何整理文章與引用來源]]
 - **網頁與網址**　[[reading-a-url|看懂 HTTPS、路徑與查詢參數]]
 - **寫作與發布**　[[writing-workflow|用 Obsidian 整理草稿與標籤]]
-- **AWS**　[[course-2026-12-28|2026-12-28 AWS 課程筆記｜資料庫、容器部署與雲端維運]]、[[course-2026-12-24|2026-12-24 AWS 課程筆記｜課程回顧與 CloudFormation 實戰架構]]、[[course-2026-12-21|2026-12-21 AWS 課程筆記｜黑板架構與運作流程]]
+- **AWS**　[[course-2026-12-30|2026-12-30 AWS 課程筆記｜Amazon RDS 完整生命週期與維運實戰]]、[[course-2026-12-28|2026-12-28 AWS 課程筆記｜資料庫、容器部署與雲端維運]]、[[course-2026-12-24|2026-12-24 AWS 課程筆記｜課程回顧與 CloudFormation 實戰架構]]、[[course-2026-12-21|2026-12-21 AWS 課程筆記｜黑板架構與運作流程]]
 - **CI/CD**　[[course-2026-12-24|2026-12-24 AWS 課程筆記｜課程回顧與 CloudFormation 實戰架構]]、[[course-2026-12-16|2026-12-16 DevOps 課程筆記｜學習部落格核心觀念與完整流程]]
 - **cloudformation**　[[course-2026-12-24|2026-12-24 AWS 課程筆記｜課程回顧與 CloudFormation 實戰架構]]
-- **database**　[[course-2026-12-28|2026-12-28 AWS 課程筆記｜資料庫、容器部署與雲端維運]]
+- **database**　[[course-2026-12-30|2026-12-30 AWS 課程筆記｜Amazon RDS 完整生命週期與維運實戰]]、[[course-2026-12-28|2026-12-28 AWS 課程筆記｜資料庫、容器部署與雲端維運]]
 - **DevOps**　[[course-2026-12-18|2026-12-18 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]、[[course-2026-12-17|2026-12-17 DevOps 課程筆記｜Docker 基礎與實戰個人學習筆記]]、[[course-2026-12-16|2026-12-16 DevOps 課程筆記｜學習部落格核心觀念與完整流程]]、[[course-2026-12-14|2026-12-14 DevOps 課程筆記｜從一篇筆記到一個看得到的網站]]
 - **Docker**　[[course-2026-12-28|2026-12-28 AWS 課程筆記｜資料庫、容器部署與雲端維運]]、[[course-2026-12-18|2026-12-18 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]、[[course-2026-12-17|2026-12-17 DevOps 課程筆記｜Docker 基礎與實戰個人學習筆記]]
 - **Git**　[[course-2026-12-16|2026-12-16 DevOps 課程筆記｜學習部落格核心觀念與完整流程]]、[[course-2026-12-14|2026-12-14 DevOps 課程筆記｜從一篇筆記到一個看得到的網站]]、[[learning-2026-12-14|GitHub 已收到文章，為什麼網站還看不到？]]
@@ -47,6 +50,7 @@ publish: true
 - **Linux**　[[course-2026-12-17|2026-12-17 DevOps 課程筆記｜Docker 基礎與實戰個人學習筆記]]
 - **networking**　[[course-2026-12-21|2026-12-21 AWS 課程筆記｜黑板架構與運作流程]]
 - **prometheus**　[[course-2026-12-18|2026-12-18 DevOps 課程筆記｜用 Docker Compose 與 Prometheus 監控 Nginx]]
+- **rds**　[[course-2026-12-30|2026-12-30 AWS 課程筆記｜Amazon RDS 完整生命週期與維運實戰]]
 
 ## 📝 實作紀錄
 
